@@ -1,0 +1,62 @@
+# Python-generated files
+__pycache__/
+*.py[co]
+*.pyc
+*.pyo
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*.tmp
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# User-specific configuration
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# JSON data (если не нужно хранить историю в репозитории)
+# Раскомментируйте следующую строку, если не хотите сохранять историю цитат в Git:
+# quotes_data.json
+
+# Backup files
+*~
+*.bak
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller
+*.spec
+
+# IPython notebook
+.ipynb_checkpoints
+
+# mypy
+.mypy_cache/
